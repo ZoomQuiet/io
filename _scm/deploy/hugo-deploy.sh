@@ -39,10 +39,13 @@ if [ "$DRY_RUN" = "1" ]; then
     exit 0
 fi
 
-# 从本地 wrangler.toml 读取 Cloudflare 凭据 (该文件不入库)
-if [ -f wrangler.toml ]; then
-    CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-$(sed -n 's/^CLOUDFLARE_API_TOKEN[[:space:]]*=[[:space:]]*"\(.*\)"/\1/p' wrangler.toml | head -1)}"
-    CLOUDFLARE_ACCOUNT_ID="${CLOUDFLARE_ACCOUNT_ID:-$(sed -n 's/^CLOUDFLARE_ACCOUNT_ID[[:space:]]*=[[:space:]]*"\(.*\)"/\1/p' wrangler.toml | head -1)}"
+# 凭据来源优先 env,否则读仓库外的 ~/.config/io/cloudflare.env (绝不放仓库内)
+CF_ENV_FILE="${CF_ENV_FILE:-$HOME/.config/io/cloudflare.env}"
+if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && [ -f "$CF_ENV_FILE" ]; then
+    set -a
+    # shellcheck disable=SC1090
+    . "$CF_ENV_FILE"
+    set +a
 fi
 : "${CLOUDFLARE_API_TOKEN:?缺少 CLOUDFLARE_API_TOKEN}"
 : "${CLOUDFLARE_ACCOUNT_ID:?缺少 CLOUDFLARE_ACCOUNT_ID}"

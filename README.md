@@ -29,7 +29,7 @@
 ├── _scm/deploy/hugo-deploy.sh    # 编译 + wrangler 发布
 ├── layouts/partials/comments.html # Giscus 注入（字面量声明）
 ├── themes/PaperMod/          # 主题（入库）
-├── wrangler.toml             # 部署凭据（gitignore，绝不上传）
+├── wrangler.toml             # Pages 配置（无凭据，gitignore）
 ├── docs/                     # 【旧】MkDocs 源码（可删）
 ├── site/                     # 【旧】MkDocs 构建产物（可删）
 ├── mkdocs*.yml / inv/ / tasks.py / pyproject.toml / uv.lock
@@ -101,10 +101,9 @@ bash _scm/deploy/hugo-deploy.sh   # = hugo --gc --minify && wrangler pages deplo
 fj issue comment 148 -C /opt/src/DAMA --body-file comment.md
 ```
 
-发布前务必确保本地 `wrangler.toml` 凭据可用、且 `env` 中无旧 token 遮蔽：
+发布前确保凭据文件 `~/.config/io/cloudflare.env`（权限 600）存在，脚本自动加载：
 
 ```bash
-unset CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID   # 若被旧值占用
 bash _scm/deploy/hugo-deploy.sh
 ```
 
@@ -128,15 +127,13 @@ node -v
 git clone https://github.com/ZoomQuiet/io.git && cd io
 
 # 4) 配置发布凭据 —— 只放本机，绝不入库/上传
-cat > wrangler.toml <<'EOF'
-name = "io"
-account_id = "<你的 CF ACCOUNT_ID>"
-[pages]
-project_name = "io"
-[[pages.advanced]]
-build_command = ""
+mkdir -p ~/.config/io
+cat > ~/.config/io/cloudflare.env <<'EOF'
+CLOUDFLARE_API_TOKEN="<你的 CF API TOKEN>"
+CLOUDFLARE_ACCOUNT_ID="<你的 CF ACCOUNT_ID>"
 EOF
-# 让 deploy 脚本读取凭据（脚本支持从 wrangler.toml 读取 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID）
+chmod 600 ~/.config/io/cloudflare.env
+# 脚本优先用 env 变量，其次加载该文件；token 绝不写入仓库内任何文件
 
 # 5) 首次编译
 unset CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
@@ -149,7 +146,7 @@ npx --yes wrangler@4 pages deploy public --project-name=io --branch=preview-test
 bash _scm/deploy/hugo-deploy.sh
 ```
 
-> 新主机发布只需：Hugo + node/wrangler + git + `wrangler.toml`（凭据）。仓库内主题与脚本齐全，不依赖任何外部主题下载。
+> 新主机发布只需：Hugo + node/wrangler + git + `~/.config/io/cloudflare.env`（凭据）。仓库内主题与脚本齐全，不依赖任何外部主题下载。
 
 ---
 
