@@ -8,6 +8,27 @@
 
 ---
 
+## 2026-12-05 20:25 — 发布记录（5 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `888a266fe` |
+| 变更基线 | `b76bfcf` |
+| 上次发布时 HEAD | `2111762ab` |
+| CF Pages 部署 | `d9ecd848-b075-4097-903e-8bd4cb13a55f` (Production / main) |
+| 预览地址 | https://d9ecd848.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1161 pages / 2478 files, 95M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `b76bfcf`）
+
+- `M` `README.md`
+- `M` `_scm/deploy/hugo-deploy.sh`
+- `M` `content/Weekly/26/20261129-w47.md`
+- `A` `content/Weekly/26/20261205-w48.md`
+- `A` `.mana/`
+
 ## 2026-11-29 21:13 — 发布记录（2 项内容变更）
 
 | 项目 | 内容 |
