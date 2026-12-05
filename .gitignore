@@ -20,3 +20,6 @@ wrangler.toml
 public/
 resources/
 .hugo_build.lock
+
+# Local agent runtime state
+.mana/
