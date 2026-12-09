@@ -8,6 +8,24 @@
 
 ---
 
+## 2026-12-09 10:23 — 发布记录（2 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `bc6bf3862` |
+| 变更基线 | `2cc46f0` |
+| 上次发布时 HEAD | `888a266fe` |
+| CF Pages 部署 | `a893e649-f3e5-4083-8e18-1f80adcee516` (Production / main) |
+| 预览地址 | https://a893e649.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1162 pages / 2481 files, 95M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `2cc46f0`）
+
+- `M` `.gitignore`
+- `A` `content/MurMur/26/20261209-rfc-as-wra.md`
+
 ## 2026-12-05 20:25 — 发布记录（5 项内容变更）
 
 | 项目 | 内容 |
