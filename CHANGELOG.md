@@ -8,6 +8,23 @@
 
 ---
 
+## 2026-12-18 11:57 — 发布记录（1 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `68cc1ca2d` |
+| 变更基线 | `bcb6f39` |
+| 上次发布时 HEAD | `11522e321` |
+| CF Pages 部署 | `4efa61cb-2791-4d06-98de-ccc4adf30d5b` (Production / main) |
+| 预览地址 | https://4efa61cb.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1166 pages / 2491 files, 96M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `bcb6f39`）
+
+- `M` `content/MurMur/26/20261218-poteto-pr-vs-bug.md`
+
 ## 2026-12-18 11:51 — 发布记录（4 项内容变更）
 
 | 项目 | 内容 |
