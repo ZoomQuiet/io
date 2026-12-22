@@ -8,6 +8,25 @@
 
 ---
 
+## 2026-12-22 15:03 — 发布记录（3 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `4b0533003` |
+| 变更基线 | `834f6c5` |
+| 上次发布时 HEAD | `a9b92ca75` |
+| CF Pages 部署 | `1bf5cebd-581d-4d83-b39c-4e19f0755330` (Production / main) |
+| 预览地址 | https://1bf5cebd.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1168 pages / 2496 files, 96M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `834f6c5`）
+
+- `M` `_historic/_drafts/Nogizaka46.md`
+- `A` `content/MurMur/26/20261222-ide2ade.md`
+- `M` `content/Weekly/26/20261220-w50.md`
+
 ## 2026-12-20 22:05 — 发布记录（1 项内容变更）
 
 | 项目 | 内容 |
