@@ -8,6 +8,28 @@
 
 ---
 
+## 2026-12-27 22:59 — 发布记录（6 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `a1898bd4b` |
+| 变更基线 | `f15be6c` |
+| 上次发布时 HEAD | `4b0533003` |
+| CF Pages 部署 | `08b5cec9-6ee9-430a-a562-0383907bbeb8` (Production / main) |
+| 预览地址 | https://08b5cec9.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1180 pages / 2515 files, 96M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `f15be6c`）
+
+- `M` `README.md`
+- `M` `content/MurMur/26/20261222-ide2ade.md`
+- `A` `content/OldTouch/20261224-rtfd-books-inventory.md`
+- `A` `content/Weekly/26/20261227-w51.md`
+- `A` `functions/_middleware.ts`
+- `A` `layouts/robots.txt`
+
 ## 2026-12-22 15:03 — 发布记录（3 项内容变更）
 
 | 项目 | 内容 |
