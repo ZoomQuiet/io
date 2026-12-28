@@ -8,6 +8,28 @@
 
 ---
 
+## 2026-12-28 23:44 — 发布记录（6 项内容变更）
+
+| 项目 | 内容 |
+|------|------|
+| 发布时 HEAD | `7d8b1be88` |
+| 变更基线 | `7d8b1be` |
+| 上次发布时 HEAD | `368055573` |
+| CF Pages 部署 | `14009d88-e184-4521-940e-a1b205a31393` (Production / main) |
+| 预览地址 | https://14009d88.io-8h2.pages.dev |
+| 工具链 | Hugo v0.147.9 · wrangler 4.127.1 |
+| 构建产物 | 1187 pages / 2531 files, 98M |
+| 记录方式 | 自动（`_scm/deploy/changelog.py`） |
+
+### 本次内容变更（相对 `7d8b1be`）
+
+- `R` `content/MurMur/26/20261228-gnu-to-lnu/20261228-gnu2lnu-1.png`
+- `R` `content/MurMur/26/20261228-gnu-to-lnu/20261228-gnu2lnu-2.png`
+- `R` `content/MurMur/26/20261228-gnu-to-lnu/20261228-gnu2lnu-3.png`
+- `R` `content/MurMur/26/20261228-gnu-to-lnu/20261228-gnu2lnu-4.png`
+- `R` `content/MurMur/26/20261228-gnu-to-lnu/20261228-gnu2lnu-5.png`
+- `RM` `content/MurMur/26/20261228-gnu-to-lnu/index.md`
+
 ## 2026-12-28 23:43 — 发布记录（7 项内容变更）
 
 | 项目 | 内容 |
